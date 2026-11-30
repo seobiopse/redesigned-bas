@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Photo placeholder">
+<rect width="500" height="500" fill="#f8fafc"/>
+<rect x="12" y="12" width="476" height="476" rx="18" fill="none" stroke="#cbd5e1" stroke-width="3" stroke-dasharray="10 10"/>
+<circle cx="250" cy="190" r="72" fill="#e2e8f0"/><circle cx="250" cy="190" r="48" fill="none" stroke="#94a3b8" stroke-width="6"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#334155">
+<text x="250" y="320" font-size="26" font-weight="bold">Craft Button Badge Machine</text>
+<text x="250" y="356" font-size="22">57mm starter kit</text>
+<text x="250" y="404" font-size="19" fill="#64748b">Product photo to come</text></g>
+</svg>
